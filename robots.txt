@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After setting the real domain in sitemap.xml, uncomment:
+# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
