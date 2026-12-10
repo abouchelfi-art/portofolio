@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEST DESIGN – Creative Graphics | استوديو تصميم جرافيكي وهوية بصرية</title>
+    <meta
+      name="description"
+      content="BEST DESIGN استوديو مستقل متخصص في التصميم الجرافيكي، تصميم الشعارات والهوية البصرية. نحوّل الأفكار إلى هويات بصرية تصنع الفرق."
+    />
+    <meta name="author" content="BEST DESIGN – Creative Graphics" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#17376D" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- Language entry points (real URLs: /ar/ /fr/ /en/) -->
+    <link rel="alternate" hreflang="ar" href="ar/" vite-ignore />
+    <link rel="alternate" hreflang="fr" href="fr/" vite-ignore />
+    <link rel="alternate" hreflang="en" href="en/" vite-ignore />
+    <link rel="alternate" hreflang="x-default" href="./" vite-ignore />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BEST DESIGN – Creative Graphics" />
+    <meta property="og:title" content="BEST DESIGN – Creative Graphics | استوديو تصميم جرافيكي وهوية بصرية" />
+    <meta
+      property="og:description"
+      content="نحوّل الأفكار إلى هويات بصرية تصنع الفرق: تصميم الشعارات، الهوية البصرية والحلول الإبداعية للعلامات التجارية."
+    />
+    <meta property="og:locale" content="ar_DZ" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A86F1'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Set language and direction from the URL before first paint (no RTL/LTR flash).
+      (function () {
+        var m = location.hash.match(/^#\/(ar|fr|en)(\/|$|\?)/);
+        var lang = m ? m[1] : null;
+        if (!lang) {
+          try {
+            lang = localStorage.getItem('bd-lang');
+          } catch (e) {}
+        }
+        if (lang === 'fr' || lang === 'en') {
+          document.documentElement.lang = lang;
+          document.documentElement.dir = 'ltr';
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "BEST DESIGN",
+        "alternateName": "BEST DESIGN – Creative Graphics",
+        "description": "استوديو مستقل متخصص في التصميم الجرافيكي وتصميم الشعارات والهوية البصرية.",
+        "slogan": "نحوّل الأفكار إلى هويات بصرية تصنع الفرق.",
+        "telephone": "+213774177623",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "حي بن سونة",
+          "addressLocality": "الشلف",
+          "addressRegion": "ولاية الشلف",
+          "addressCountry": "DZ"
+        },
+        "areaServed": ["DZ", "Worldwide"],
+        "knowsLanguage": ["ar", "fr", "en"],
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=61558618837074",
+          "https://www.behance.net/aboubakrchlefi"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+213774177623",
+          "contactType": "customer service",
+          "availableLanguage": ["Arabic", "French", "English"]
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Graphic design services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Logo Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brand Identity Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brand Visual Systems" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Ad Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Product Cover Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Label & Packaging Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Card Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Poster Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Cover Design" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Promotional Material Design" } }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
